@@ -1,0 +1,14 @@
+# Neovim runtime junk
+.config/nvim/.netrwhist
+.config/nvim/undo/
+.config/nvim/swap/
+.config/nvim/backup/
+.config/nvim/session/
+.config/nvim/view/
+.config/nvim/*.tmp
+
+# OMC session/state
+.omx/
+
+# macOS junk
+.DS_Store

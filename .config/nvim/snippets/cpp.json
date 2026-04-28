@@ -1,0 +1,44 @@
+{
+  "CP Template": {
+    "prefix": "xc",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "using namespace std;",
+      "",
+      "void solve() {",
+      "  $0",
+      "}",
+      "",
+      "int main() {",
+      "  ios_base::sync_with_stdio(false);",
+      "  cin.tie(nullptr);",
+      "  int tt = 1;",
+      "  cin >> tt;",
+      "  while (tt--) {",
+      "    solve();",
+      "  }",
+      "  return 0;",
+      "}"
+    ],
+    "description": "Competitive programming template with fast I/O"
+  },
+  "CP Single Problem Template": {
+    "prefix": "xs",
+    "body": [
+      "#include <bits/stdc++.h>",
+      "using namespace std;",
+      "",
+      "void solve() {",
+      "  $0",
+      "}",
+      "",
+      "int main() {",
+      "  ios_base::sync_with_stdio(false);",
+      "  cin.tie(nullptr);",
+      "  solve();",
+      "  return 0;",
+      "}"
+    ],
+    "description": "Single problem template with solve function"
+  }
+}
